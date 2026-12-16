@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://shankar-bangle-store.netlify.app/sitemap.xml
